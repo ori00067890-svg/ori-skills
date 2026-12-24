@@ -40,7 +40,7 @@ Use it to notice gaps. Do not read it out, and skip what does not apply.
 
 ## Size
 
-- Fits in one small phase: say so. Ask one short round, and write a short spec with a single phase.
+- A small change: recommend `/ori:quick`. If Ori prefers to stay here, ask one short round and write a short spec with a single phase.
 - Really several projects: say so, agree on the order, and plan only the first.
 
 ## Save as you go

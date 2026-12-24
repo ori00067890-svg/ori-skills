@@ -29,7 +29,9 @@ Look at `.work/` in the project root, then read only the step file you need, whe
 | `progress.md` says `Stage: interview` | Step 1. Read the draft spec and continue from its open questions. |
 | `Stage: spec-review` | Step 2, at the approval stop |
 | `Stage: phase-review` | Step 3, at the approval stop |
-| `Stage: ready` | Tell Ori the plan is done, and ask what should change. |
+| `Stage: ready` or `done` | Tell Ori where it stands, and ask what should change. Do not change a phase that has already started. |
+
+The plugin's standards are in `${CLAUDE_PLUGIN_ROOT}/standards/`.
 
 If several unfinished plans exist and the request names none, ask which one.
 
