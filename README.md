@@ -22,7 +22,12 @@ Needs Git, and access to this private repository. In Claude Code:
 /reload-plugins
 ```
 
-If the first line fails on access, run `git ls-remote https://github.com/ori00067890-svg/ori-skills.git` in a terminal, sign in once in the window that opens, and try again.
+If the first line fails on access, sign in to GitHub once in a terminal and try again:
+
+- Ubuntu: `sudo apt install gh`, then `gh auth login` (choose HTTPS), then `gh auth setup-git`
+- Windows: `git ls-remote https://github.com/ori00067890-svg/ori-skills.git`, and sign in in the window that opens
+
+Install once on each machine you work on.
 
 ## Update
 
