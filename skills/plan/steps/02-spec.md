@@ -47,7 +47,7 @@ Stage: interview
 |---|---|---|---|
 ```
 
-`Stage` is one of `interview`, `spec-review`, `phase-review`, `ready`. The table stays empty until step 3.
+`Stage` is one of `interview`, `spec-review`, `phase-review`, `ready`, and `done` once everything is merged. The table stays empty until step 3.
 
 ## Check it yourself
 

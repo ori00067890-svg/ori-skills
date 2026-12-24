@@ -46,10 +46,10 @@ What a builder might be tempted to add, and which phase owns it.
 | Deliver | Where |
 |---|---|
 | Code and tests | One pull request |
-| Summary: what was built, what differs from the plan, what the next phase must know | `output/summary.md` in this folder |
+| Report: what was built, what differs from the plan, what the next phase must know | Last message to the manager, who saves it as `output/summary.md` |
 ```
 
-Standards are named, not linked: `general` always, `security` when the phase handles input, secrets, network or permissions, and one per language used. They ship with this plugin and the build step finds them.
+Standards are named, not linked: `general` always, `security` when the phase handles input, secrets, network or permissions, and one per language used. They ship with this plugin, and the build step finds them. Name only files that exist in the plugin's `standards/` folder. If a language has none, tell Ori.
 
 Put order and status only in `progress.md`, one row per phase. Write these rows last, after all phase files exist:
 
@@ -93,4 +93,4 @@ End your turn. On changes, update the files and ask again.
    ```
 
 3. Make sure the project's `CLAUDE.md` has the line `Planned work: see .work/CONTEXT.md`. If there is no `CLAUDE.md`, create one with one sentence on what the project is, and that line. Change nothing else in it.
-4. Tell Ori in one or two lines, in Hebrew, that the plan is ready, that nothing was committed, and that the next command is `/ori:build`. If that command is not installed, say it is not available yet. Do not start building.
+4. Tell Ori in one or two lines, in Hebrew, that the plan is ready, that nothing was committed, and that the next command is `/ori:build`, or `/ori:build-auto` to have review fixes made automatically. Do not start building.

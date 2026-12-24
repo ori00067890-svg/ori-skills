@@ -1,9 +1,9 @@
 # Third-party notices
 
-Parts of the `plan` skill are adapted from the projects below, all under the MIT License.
+Parts of the skills and agents are adapted from the projects below, all under the MIT License.
 
-- mattpocock/skills (grilling, to-spec, to-tickets): Copyright (c) 2026 Matt Pocock
-- obra/superpowers (brainstorming, writing-plans): Copyright (c) 2025 Jesse Vincent
+- mattpocock/skills (grilling, to-spec, to-tickets, tdd, diagnosing-bugs, code-review): Copyright (c) 2026 Matt Pocock
+- obra/superpowers (brainstorming, writing-plans, subagent-driven-development, systematic-debugging, verification-before-completion): Copyright (c) 2025 Jesse Vincent
 - RinDig/Interpretable-Context-Methodology (stage contracts, layered context): Copyright (c) 2026 Model Workspace Protocol Contributors
 
 ## MIT License
