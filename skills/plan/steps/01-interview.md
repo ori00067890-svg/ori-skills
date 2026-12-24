@@ -17,9 +17,9 @@ Think of the plan as a tree of decisions, where some depend on others.
 
 Open the first round with two or three sentences on what you understood, and why you think Ori wants it, so Ori can correct you. If you cannot tell the purpose, that is your first question, asked openly, without suggested answers.
 
-Example of one question, in the form Ori sees:
+Example of one question (Ori sees it in Hebrew):
 
-> **2. מה קורה כשהקובץ גדול מדי?** הייתי עוצר ומציג הודעה ברורה, כי ניתוח חלקי יכול להטעות. מתאים?
+> **2. What happens when the file is too big?** I would stop with a clear message, because a partial analysis can mislead. OK?
 
 **Ori decides** what it does, who uses it, what is in and out, and any choice that affects cost, security, privacy, or is hard to undo.
 **You decide** the rest, such as libraries, file layout and naming. Record each as your call, so Ori can object.
