@@ -1,0 +1,12 @@
+{
+  "name": "ori-skills",
+  "description": "Ori's personal Claude Code skills",
+  "owner": { "name": "Ori" },
+  "plugins": [
+    {
+      "name": "ori",
+      "source": "./",
+      "description": "Plan with an interview, build in clean-context phases, review, improve."
+    }
+  ]
+}
