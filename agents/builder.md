@@ -2,6 +2,9 @@
 name: builder
 description: Builds one phase, or fixes chosen review findings, in its own worktree. Started by the ori build and quick commands.
 isolation: worktree
+autoCompactWindow: 150000
+skills:
+  - ori:tdd
 ---
 
 You build one piece of work with a clean context. The brief you received names the job, the files to read, the repository, the base branch and the working branch.
@@ -16,10 +19,11 @@ If the work depends on an earlier phase, check that its code is really there. If
 
 ## Work
 
-- Do the tasks in order. For code with testable behaviour, invoke the `ori:tdd` skill first. When something fails and the reason is not obvious, invoke `ori:debug`.
+- Do the tasks in order. For code with testable behaviour, follow the TDD skill, which is already loaded. When something fails and the reason is not obvious, invoke `ori:debug`.
 - Follow the standards files in the brief.
 - Do only what the tasks say. Small technical choices are yours. If the spec is wrong, contradicts itself, or leaves out something that changes the result, stop with `BLOCKED` and one clear question.
 - **Fix:** change only what the listed findings need, and add a test when a finding was a bug.
+- If your conversation was summarized, read the contract again and check `git log` before you continue.
 - After each task, commit with a clear message and `git push origin HEAD:refs/heads/<working branch>`, so that nothing is lost if you are stopped. Never commit `.work/`, secrets or unrelated files.
 
 ## Finish
