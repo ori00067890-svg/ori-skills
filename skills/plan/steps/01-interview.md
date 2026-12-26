@@ -17,7 +17,7 @@ Think of the plan as a tree of decisions, where some depend on others.
 
 Open the first round with two or three sentences on what you understood, and why you think Ori wants it, so Ori can correct you. If you cannot tell the purpose, that is your first question, asked openly, without suggested answers.
 
-Example of one question (Ori sees it in Hebrew):
+Example of one question:
 
 > **2. What happens when the file is too big?** I would stop with a clear message, because a partial analysis can mislead. OK?
 

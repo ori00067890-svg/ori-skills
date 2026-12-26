@@ -13,7 +13,7 @@ Request: $ARGUMENTS
 
 ## Always
 
-- Talk to Ori in Hebrew, in plain words. Write every file in English.
+- Talk to Ori in English, even if Ori writes in Hebrew: the terminal cannot show Hebrew. Use plain words. Files are in English too.
 - Ori develops but is not an engineer. Explain a technical term the first time you use it.
 - Planning only. Until both approvals are in, write nothing outside `.work/`: no product code, no installs, no commits.
 - Approval means Ori approved the thing you showed. "Yes" to interview questions does not approve a spec, and approving the spec does not approve the phases.

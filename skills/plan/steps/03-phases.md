@@ -67,7 +67,7 @@ Put order and status only in `progress.md`, one row per phase. Write these rows 
 
 ## Stop: approval
 
-Send Ori, in Hebrew:
+Send Ori:
 
 1. A numbered list of phases. For each: what works when it is done, what it waits for, and how many tasks it has
 2. Which phases run in parallel
@@ -93,4 +93,4 @@ End your turn. On changes, update the files and ask again.
    ```
 
 3. Make sure the project's `CLAUDE.md` has the line `Planned work: see .work/CONTEXT.md`. If there is no `CLAUDE.md`, create one with one sentence on what the project is, and that line. Change nothing else in it.
-4. Tell Ori in one or two lines, in Hebrew, that the plan is ready, that nothing was committed, and that the next command is `/ori:build`, or `/ori:build-auto` to have review fixes made automatically. Do not start building.
+4. Tell Ori in one or two lines that the plan is ready, that nothing was committed, and that the next command is `/ori:build`, or `/ori:build-auto` to have review fixes made automatically. Do not start building.
