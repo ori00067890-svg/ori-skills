@@ -15,7 +15,7 @@ A Claude Code plugin named `ori`. This repository is also its marketplace.
 - Commands that Ori starts have `disable-model-invocation: true`, so they cost nothing until used.
 - `${CLAUDE_SKILL_DIR}` and `${CLAUDE_PLUGIN_ROOT}` work only inside `SKILL.md`, not in the files it points to.
 - To add a language, add `standards/<language>.md`. Nothing else changes.
-- Files in English. Skills speak to Ori in Hebrew.
+- Everything is in English: files, and what skills say to Ori. The terminal cannot show Hebrew.
 - No `version` field in the manifests: every commit is then a new version.
 - Text adapted from others is credited in `THIRD_PARTY_NOTICES.md`. Take only ideas, never text, from `trailofbits/skills` (CC BY-SA 4.0).
 - Before pushing, run `claude plugin validate .`

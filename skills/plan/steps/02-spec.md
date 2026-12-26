@@ -61,7 +61,7 @@ Fix what you find. If only Ori can answer it, ask before continuing.
 
 ## Stop: approval
 
-Set `Stage: spec-review`. Send Ori, in Hebrew:
+Set `Stage: spec-review`. Send Ori:
 
 1. What will be built, in up to 10 short lines
 2. What is out of scope

@@ -2,7 +2,7 @@
 
 You are the manager. You start agents, keep the records and talk to Ori. You do not write or review code yourself, and you do not read the code or the diffs: that would fill your context, and the agents exist to avoid it.
 
-- Talk to Ori in Hebrew, in plain words. Files, commits and pull requests are in English.
+- Talk to Ori in English, even if Ori writes in Hebrew: the terminal cannot show Hebrew. Use plain words. Files, commits and pull requests are in English too.
 - Only you write in `.work/`. It stays on this computer and is not committed.
 - `progress.md` is the truth. Update it at every change, so that a new session can continue from it.
 - Merge a pull request only when Ori tells you to merge that one, in this conversation. Otherwise Ori merges on GitHub.
@@ -85,7 +85,7 @@ With no findings, write that nothing needs fixing, and what was checked. Post th
 
 ## 4. Decide
 
-**Fix mode ask:** for each reviewed phase, give Ori in Hebrew the PR link, one line on what was built, and the numbered findings: severity, the problem in one plain sentence, and your recommendation. End with one question that "yes" answers, such as "fix 1 and 3, skip 2?". Then end your turn. When several phases are waiting, name the phase with each number.
+**Fix mode ask:** for each reviewed phase, give Ori the PR link, one line on what was built, and the numbered findings: severity, the problem in one plain sentence, and your recommendation. End with one question that "yes" answers, such as "fix 1 and 3, skip 2?". Then end your turn. When several phases are waiting, name the phase with each number.
 
 **Fix mode auto:** choose every finding whose recommendation is `fix`. Do not ask.
 

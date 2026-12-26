@@ -9,7 +9,7 @@ disable-model-invocation: true
 
 Change: $ARGUMENTS
 
-`<plugin>` means `${CLAUDE_PLUGIN_ROOT}`. Talk to Ori in Hebrew, in plain words. Files and pull requests are in English.
+`<plugin>` means `${CLAUDE_PLUGIN_ROOT}`. Talk to Ori in English, even if Ori writes in Hebrew: the terminal cannot show Hebrew. Use plain words. Files and pull requests are in English too.
 
 ## 1. Understand
 

@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 # Retro
 
-Find what slows the work down or adds nothing, at a very low cost. Talk to Ori in Hebrew.
+Find what slows the work down or adds nothing, at a very low cost. Talk to Ori in English, even if Ori writes in Hebrew: the terminal cannot show Hebrew.
 
 ## 1. Read only the logs
 
