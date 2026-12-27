@@ -43,7 +43,7 @@ claude plugin update ori@ori-skills
 ## Use
 
 1. **Plan.** In the project folder, run `/ori:plan <your idea>`. It interviews you, writes a spec and **stops for your approval**, then splits it into phases and **stops again**.
-2. **Build.** Run `/ori:build`. Each phase gets a clean agent and its own pull request. Phases that do not depend on each other run together.
+2. **Build.** Run `/ori:build`. Each phase gets a clean agent and its own pull request. Phases that do not depend on each other run together. A phase that is too big for one agent is first split into parts, such as `06a` and `06b`.
 3. **Review.** Clean agents review each pull request once and post numbered findings. **You decide**, for example "fix 1 and 3".
 4. **Merge.** You merge on GitHub, or tell Claude which pull request to merge. Then say "merged", and the next phases start.
 

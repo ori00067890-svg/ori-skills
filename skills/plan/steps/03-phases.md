@@ -18,6 +18,8 @@ If the table in `progress.md` already lists the phases, their files are complete
 
 Tasks are very small: one behaviour or change, with its own check. Usually 3 to 8 per phase; more means the phase is too big. Say what must be true, not how to write the code. "Handle errors" is not a task. "An empty file exits with code 2 and a message" is.
 
+If the project already has a plan, such as `docs/PHASE5.md`, do not wrap a whole document in one phase. "Work through steps 0 to 7" is eight tasks or more, not one. Cut phases from its steps, and in each contract name only the steps that phase does.
+
 ## Template: `02-phases/<NN>-<name>/CONTEXT.md`
 
 Paths are relative to the project root. List only what the builder needs, because it reads only what is listed.

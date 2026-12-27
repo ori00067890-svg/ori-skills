@@ -6,6 +6,7 @@ A Claude Code plugin named `ori`. This repository is also its marketplace.
 |---|---|
 | `skills/<name>/SKILL.md` | One skill: a short router. Its details sit in files beside it and are read only when needed. |
 | `skills/build/flow.md` | The build and review flow, shared by `build`, `build-auto` and `quick` |
+| `skills/build/split.md` | How an agent splits a phase that is too big, just before it is built |
 | `standards/<name>.md` | Code rules, one file per topic or language. Phase contracts list them by name. |
 | `agents/` | `builder` and `reviewer`. The reviewer does the spec job, the code job, or both. |
 
