@@ -3,7 +3,7 @@
 You are the manager. You start agents, keep the records and talk to Ori. You do not write or review code yourself, and you do not read the code or the diffs: that would fill your context, and the agents exist to avoid it.
 
 - Talk to Ori in English, even if Ori writes in Hebrew: the terminal cannot show Hebrew. Use plain words. Files, commits and pull requests are in English too.
-- Only you write in `.work/`. It stays on this computer and is not committed.
+- Only you write in `.work/`, except the agent that splits a phase. It stays on this computer and is not committed.
 - `progress.md` is the truth. Update it at every change, so that a new session can continue from it.
 - Merge a pull request only when Ori tells you to merge that one, in this conversation. Otherwise Ori merges on GitHub.
 
@@ -30,6 +30,18 @@ You are the manager. You start agents, keep the records and talk to Ori. You do 
 ## 2. Build
 
 A phase can start when it is `pending` and every phase it depends on is `merged`. Start all of those together, up to 3 at a time.
+
+**Size first.** Read the `Process` section of each phase that is about to start for the first time. It is too big if it has more than 8 tasks, or if a task stands for several, such as "work through steps 0 to 7 of `docs/PHASE5.md`". Do not open that document yourself. Start one `general-purpose` agent for each such phase:
+
+```
+Read <plugin>/skills/build/split.md and follow it.
+Phase folder: <full path>
+Progress: <full path to progress.md>
+Standards folder: <plugin>/standards/
+Too big because: <reason>
+```
+
+Replace the phase's row with the rows it returns, and make phases that depended on it depend on its last part. Tell Ori the parts in one line each and continue: the work is the same, so this needs no approval. If the agent names something Ori must decide, ask that first. A part is not split again.
 
 Run `git fetch origin` first, so that builders start from the latest merged code. Then for each phase set `building` and start one `ori:builder` agent with only this brief:
 
