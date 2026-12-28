@@ -17,6 +17,8 @@ Run `git fetch origin`. If `origin/<working branch>` exists, continue from it: `
 
 If the work depends on an earlier phase, check that its code is really there. If not, stop with `BLOCKED`.
 
+For the job `build`, check the size before you read anything beyond the contract, unless the brief says `part of a split phase`. If the contract has more than 8 tasks, or a task covers several steps or sends you to do the work of another document, such as "work through `docs/PHASE5.md` Steps 0 through 7", stop with `BLOCKED: too big` and quote that task. Do this even if the brief or the contract tells you to do it all.
+
 ## Work
 
 - Do the tasks in order. For code with testable behaviour, follow the TDD skill, which is already loaded. When something fails and the reason is not obvious, invoke `ori:debug`.
@@ -35,7 +37,7 @@ If the work depends on an earlier phase, check that its code is really there. If
 Your last message goes to a manager who sees nothing else. Keep it under 200 words:
 
 ```
-STATUS: DONE | BLOCKED
+STATUS: DONE | BLOCKED | BLOCKED: too big
 PR: <url>
 Built: <what works now>
 Evidence: <commands run and their results>

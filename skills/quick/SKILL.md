@@ -45,7 +45,7 @@ Usually 1 to 4 tasks. `security` is listed when the change handles input, secret
 Read `${CLAUDE_PLUGIN_ROOT}/skills/build/flow.md` and follow it for this single piece of work, in fix mode **ask**, with these differences:
 
 - There is no `progress.md`. Keep a `Status:` and `PR:` line at the top of the contract instead.
-- From section 1, do only the check of git, GitHub and `gh`. From section 2, skip the size check.
+- From section 1, do only the check of git, GitHub and `gh`. From section 2, skip the size check. If the builder answers `BLOCKED: too big`, recommend `/ori:plan` and stop.
 - The working branch is `quick/<name>`.
 - Start one `ori:reviewer`, not two, with `Job: both`. It reads the contract and the standards files.
 - After the merge, add the log entry as `quick/<name>`.

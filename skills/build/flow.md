@@ -31,7 +31,14 @@ You are the manager. You start agents, keep the records and talk to Ori. You do 
 
 A phase can start when it is `pending` and every phase it depends on is `merged`. Start all of those together, up to 3 at a time.
 
-**Size first.** Read the `Process` section of each phase that is about to start for the first time. It is too big if it has more than 8 tasks, or if a task stands for several, such as "work through steps 0 to 7 of `docs/PHASE5.md`". Do not open that document yourself. Start one `general-purpose` agent for each such phase:
+### Check the size, before every new phase
+
+Read the `Process` section of its contract. It is **too big** if any of these is true, even when it has only a few tasks:
+
+- It has more than 8 tasks.
+- A task covers several steps, or sends the builder to do the work of another document. "Work through `docs/PHASE5.md` Steps 0 through 7" is too big.
+
+Never start a builder on a phase that is too big. Do not open the other document yourself. Start one `general-purpose` agent for each such phase:
 
 ```
 Read <plugin>/skills/build/split.md and follow it.
@@ -43,6 +50,8 @@ Too big because: <reason>
 
 Replace the phase's row with the rows it returns, and make phases that depended on it depend on its last part. Tell Ori the parts in one line each and continue: the work is the same, so this needs no approval. If the agent names something Ori must decide, ask that first. A part is not split again.
 
+### Start the builders
+
 Run `git fetch origin` first, so that builders start from the latest merged code. Then for each phase set `building` and start one `ori:builder` agent with only this brief:
 
 ```
@@ -52,12 +61,14 @@ Main checkout, for .work/ paths: <full path>
 Standards: <plugin>/standards/<name>.md for each name in the contract, as full paths
 Base branch: <default branch>
 Working branch: <feature>/<NN>-<name>
+Size: <number> tasks, biggest: "<quote the biggest task>" | part of a split phase
 ```
 
 Write real paths in place of `<plugin>`. If a standards file does not exist, leave it out and tell Ori once.
 
 - `DONE`: check that the pull request exists. Save the report as `output/summary.md` in the phase folder, add the PR to the table, set `review`.
-- `BLOCKED`: answer it if the spec answers it, and start a new builder with the answer added. Otherwise set `blocked` and ask Ori. Put Ori's answer in the spec before you continue.
+- `BLOCKED: too big`: split the phase as above, and start builders on the parts. Do not argue with the builder.
+- `BLOCKED` for another reason: answer it if the spec answers it, and start a new builder with the answer added. Otherwise set `blocked` and ask Ori. Put Ori's answer in the spec before you continue.
 - No useful result: try once more with a new builder. After that, set `blocked` and tell Ori what happened.
 
 Other phases continue while one is blocked.
